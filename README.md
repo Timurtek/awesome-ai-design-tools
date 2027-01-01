@@ -47,6 +47,7 @@ You already have the design. These turn it into production-ish code. The categor
 
 - **[Builder.io Visual Copilot](https://www.builder.io/m/design-to-code)** — the most technically sophisticated of the bunch. Uses an AI model plus the open-source [Mitosis](https://github.com/BuilderIO/mitosis) compiler to turn flat Figma into real component hierarchies across frameworks. My pick when code quality matters.
 - **[Subframe](https://subframe.com/)** — design-system-aware UI building: compose screens in a visual editor against your own component library and ship clean, idiomatic React. The closest thing here to the design-technologist sweet spot.
+- **[Silt](https://silt.app/)** — A coding-agent editor on a canvas that runs your React, Next.js or Vite app, where local coding agents edit it visually and open pull requests with before and after images.
 - **[Anima](https://www.animaapp.com/)** — most consistent multi-framework output (React/HTML/CSS/Vue); clean enough to work with directly. Edges toward "product builder."
 - **[Locofy](https://www.locofy.ai/)** — modular, reusable components with smart class naming and proper props. The closest Anima alternative; often more readable output.
 - **[TeleportHQ](https://teleporthq.io/)** — visual builder with code export; handy for landing pages and lighter front-ends.
